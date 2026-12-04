@@ -1,6 +1,7 @@
 import SvgPencil from "./components/svg/SvgPencil";
 import SvgClose from "./components/svg/SvgClose";
 import Button from "./components/html/Button";
+import Input from "./components/html/Input";
 
 export default function App() {
   return (
@@ -10,11 +11,7 @@ export default function App() {
       {/* <!-- 할 일 등록 --> */}
       <form className="todo__form">
         <div className="todo__editor">
-          <input
-            type="text"
-            className="todo__input"
-            placeholder="Enter Todo List"
-          />
+          <Input type="text" className="todo__input" placeholder="Enter Todo List" />
           <Button className="todo__button" type="submit">Add</Button>
         </div>
       </form>
