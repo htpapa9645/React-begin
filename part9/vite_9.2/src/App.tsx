@@ -2,6 +2,7 @@ import SvgPencil from "./components/svg/SvgPencil";
 import SvgClose from "./components/svg/SvgClose";
 import Button from "./components/html/Button";
 import Input from "./components/html/Input";
+import Checkbox from "./components/html/Checkbox";
 
 export default function App() {
   return (
@@ -24,10 +25,9 @@ export default function App() {
         {/* <!-- 할 일 목록이 있을 때 --> */}
         {/* <!-- 할 일이 완료되면 .todo__item--complete 추가 --> */}
         <li className="todo__item todo__item--complete">
-          <div className="todo__checkbox-group">
-            <input type="checkbox" className="todo__checkbox" checked />
-            <label>Eat Breakfast</label>
-          </div>
+          <Checkbox parentClassName="todo__checkbox-group" type="checkbox" className="todo__checkbox" checked>
+            Eat Breakfast
+          </Checkbox>
           {/* <!-- 할 일을 수정할 때만 노출 (.todo__checkbox-group은 비노출) --> */}
           {/* <!-- <input type="text" class="todo__modify-input" /> --> */}
           <div className="todo__button-group">
