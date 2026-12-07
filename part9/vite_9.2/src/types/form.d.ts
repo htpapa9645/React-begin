@@ -1,2 +1,0 @@
-type HTMLInputType = 'text' | 'password' | 'email' | 'number' | 'tel' | 'url' | 'search' | 'data' | 'time' | 'datetime-loacl' | 'month' |
-                      'weel' | 'file' | 'hidden' | 'image' | 'submit' | 'reset' | 'button' | 'color' | 'range' | 'checkbox' | 'radio';
