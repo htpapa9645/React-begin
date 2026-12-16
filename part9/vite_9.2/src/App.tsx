@@ -55,7 +55,7 @@ export default function App() {
     setTodos((todos) => [
       ...todos,
       {
-        id: new Date().getTime(). // 고유 ID
+        id: new Date().getTime(), // 고유 ID
         title,
         done: false,
       },
