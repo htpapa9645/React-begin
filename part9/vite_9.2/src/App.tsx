@@ -67,7 +67,7 @@ export default function App() {
       {/* 할 일 등록 */}
       <TodoEditor addTodo={addTodo} />
       {/* 할 일 먹록 */}
-      <TodoList />
+      <TodoList todos={todos} />
     </div>
   );
 }

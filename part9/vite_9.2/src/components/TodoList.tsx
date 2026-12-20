@@ -35,13 +35,15 @@
 import TodoListItem from "./TodoListItem";
 import TodoListItemEmpty from "./TodoListItemEmpty";
 
-export default function TodoList() {
+export default function TodoList({ todos } : { todos : Todo[] }) {
     return (
         <ul className="todo__list">
             {/* 할 일 목록이 없는 경우 */}
-            <TodoListItemEmpty />
+            {todos.length === 0 && <TodoListItemEmpty />}
+            
             {/* 할 일 목록이 있는 경우 */}
-            <TodoListItem />
+            {todos.length > 0 &&
+             todos.map((todo) => <TodoListItem key={todo.id} todo={todo} />)}
         </ul>
     );
 }
