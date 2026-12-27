@@ -61,13 +61,22 @@ export default function App() {
       },
     ]);
   };
+
+  const toggleTodo = (id : number) => {
+    setTodos((todos) => 
+      todos.map((todo) => 
+        todo.id === id ? {...todo, done: !todo.done} : todo
+      ) // 여기에 세미콜론(;)을 찍으면 에러 발생. setTodos() 함수 호출의 인자위치이기 때문 ex) console.log(123;)
+    );
+  };
+
   return(
     <div className="todo">
       <TodoHeader />
       {/* 할 일 등록 */}
       <TodoEditor addTodo={addTodo} />
       {/* 할 일 먹록 */}
-      <TodoList todos={todos} />
+      <TodoList todos={todos} toggleTodo={toggleTodo} />
     </div>
   );
 }
